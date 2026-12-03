@@ -110,7 +110,6 @@
       <img src="https://img.shields.io/badge/Postman-orange?style=for-the-badge&logo=postman&logoColor=white" alt="Postman">
       <img src="https://img.shields.io/badge/Linksys-black?style=for-the-badge&logo=linksys&logoColor=white" alt="Linksys">
       <img src="https://img.shields.io/badge/Proton%20VPN-gray?style=for-the-badge&logo=protonvpn&logoColor=%2366DEB1" alt="Proton VPN">
-      <img src="https://img.shields.io/badge/Splunk-orange?style=for-the-badge&logo=splunk&logoColor=black" alt="Splunk">
       <img src="https://img.shields.io/badge/Socket.io-white?style=for-the-badge&logo=socketdotio&logoColor=black" alt="Socket.io">
       <img src="https://img.shields.io/badge/ifixit-blue?style=for-the-badge&logo=ifixit&logoColor=white" alt="iFixit">
       <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare">
