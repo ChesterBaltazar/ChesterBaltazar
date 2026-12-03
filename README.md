@@ -99,7 +99,6 @@
       <img src="https://img.shields.io/badge/Lazyvim-2E7DE9?style=for-the-badge&logo=lazyvim&logoColor=white" alt="LazyVim">
       <img src="https://img.shields.io/badge/tor-%237E4798.svg?style=for-the-badge&logo=tor-project&logoColor=white" alt="Tor">
       <img src="https://img.shields.io/badge/Namecheap-DE3723?style=for-the-badge&logo=namecheap&logoColor=white" alt="Namecheap">
-      <img src="https://img.shields.io/badge/Podman-%23892CA0.svg?style=for-the-badge&logo=podman&logoColor=white" alt="Podman">
       <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
       <img src="https://img.shields.io/badge/tailscale-black?style=for-the-badge&logo=tailscale&logoColor=white" alt="Tailscale">
       <img src="https://img.shields.io/badge/GNOME%20terminal-black?style=for-the-badge&logo=gnometerminal&logoColor=white" alt="GNOME Terminal">
