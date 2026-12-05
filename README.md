@@ -151,7 +151,7 @@
     <th>What it does</th>
   </tr>
   <tr>
-    <th><a href="#">Campus Computer Laboratory Network Setup</a></th>
+    <th><a href="#">Home Network Setup</a></th>
     <th><i>Description coming soon.</i></th>
   </tr>
 </table>
