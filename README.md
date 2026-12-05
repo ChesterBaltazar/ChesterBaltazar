@@ -152,7 +152,11 @@
   </tr>
   <tr>
     <th><a href="#">Home Network Setup</a></th>
-    <th><i>Description coming soon.</i></th>
+    <th><i>Description coming soon!!!</i></th>
+<tr>
+<th><a href="">DHCP and Internet Access</th>
+<th>Description coming soon!!!</th>
+</tr>
   </tr>
 </table>
 
