@@ -146,18 +146,28 @@
 ### Networking & Connectivity
 
 <table>
-  <tr>
+<tr>
     <th>Project</th>
     <th>What it does</th>
-  </tr>
-  <tr>
+</tr>
+<tr>
     <th><a href="#">Home Network Setup</a></th>
     <th><i>Description coming soon!!!</i></th>
-<tr>
-<th><a href="">DHCP and Internet Access</th>
-<th>Description coming soon!!!</th>
 </tr>
-  </tr>
+<tr>
+    <th><a href="#">DHCP and Internet Access</th>
+    <th><i>Description coming soon!!!</i></th>
+</tr>
+<tr>
+    <th><a href="#"></th>
+    <th></th>
+    </tr>
+<tr>
+    <th></th>
+    <th></th>
+</tr>
+    <th></th>
+    <th></th>
 </table>
 
 ## 🧪 Homelab Stacks
