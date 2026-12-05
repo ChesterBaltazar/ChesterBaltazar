@@ -220,9 +220,9 @@ i use cloud-based storage and infrastructure in order to manage my academic and 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img alt="GitHub Stats" width="50%" src="https://github-stats-extended.vercel.app/api?username=ChesterBaltazar&rank_icon=github&custom_title=Github%20Stats&show=reviews%2Cdiscussions_started%2Cdiscussions_answered%2Cprs_merged%2Cprs_merged_percentage%2Cprs_commented%2Cprs_reviewed%2Cissues_commented%2Ccontributions%2Call_time_contribs&show_icons=true&include_all_commits=true&theme=vision-friendly-dark" />
-  <img alt="Top Languages" width="50%" src="https://github-stats-extended.vercel.app/api/top-langs?username=ChesterBaltazar&layout=compact&langs_count=15&hide_values=true&theme=dark_github" />
-  <img alt="Git Streaks" a href="https://git.io/streak-stats" <img src="https://streak-stats.demolab.com?user=ChesterBaltazar&theme=youtube-dark&border_radius=1&date_format=M%20j%5B%2C%20Y%5D&exclude_days=Tue&card_width=450&card_height=200" alt="GitHub Streak" />
+  <img alt="GitHub Stats" width="420px" height="180px" src="https://github-stats-extended.vercel.app/api?username=ChesterBaltazar&rank_icon=github&custom_title=Github%20Stats&show=reviews%2Cdiscussions_started%2Cdiscussions_answered%2Cprs_merged%2Cprs_merged_percentage%2Cprs_commented%2Cprs_reviewed%2Cissues_commented%2Ccontributions%2Call_time_contribs&show_icons=true&include_all_commits=true&theme=vision-friendly-dark" />
+  <img alt="Top Languages" width="420px" height="180px" src="https://github-stats-extended.vercel.app/api/top-langs?username=ChesterBaltazar&layout=compact&langs_count=15&hide_values=true&theme=dark_github" />
+  <img alt="Git Streaks" width="420px" height="180px" href="https://git.io/streak-stats"  src="https://streak-stats.demolab.com?user=ChesterBaltazar&theme=gotham&border_radius=20&date_format=M%20j%5B%2C%20Y%5D&card_width=450&card_height=200" alt="GitHub Streak" />
 </p>
 
 ## 🐧 Motto
