@@ -25,7 +25,7 @@
   </a>
 </p>
 
-<p align="center"><i>I break things, fix things, and automate everything.</i></p>
+<p align="center"><i><b>I Build things, Break things, and Fix things</b></i></p>
 
 ## ⏰ At a Glance
 
@@ -169,17 +169,19 @@
   <tr>
     <td>⚙️ Virtual Machines</td>
     <td>&bull; Experienced with Metasploitable, Kali Linux, and Parrot Security OS. Currently learning pfSense for computer and network security.</td>
-    <td>&bull; Kali Linux, ParrotOS, Metasploitable, pfSense, Windows Server 2019, Xfce, GNOME</td>
+    <td>&bull; Kali Linux, ParrotOS, Metasploitable, Windows Server 2019, Xfce, GNOME</td>
   </tr>
   <tr>
     <td>🛡️ Network &amp; Security</td>
-    <td>&bull; I use ProtonVPN on mobile and desktop to encrypt my data and hide my IP when connecting to public Wi-Fi.</td>
-    <td>&bull; ProtonVPN, Tor, Cloudflare, VirusTotal, Have I Been Pwned</td>
+    <td>&bull; I use AdGuard on my phone to block intrusive ads, trackers, and potentially dangerous content on the internet. I have Proton VPN on my laptop to encrypt internet traffic, hide my public IP address, and improve my online privacy. I also configured my browser to block WebRTC IP address leaks, to reduce the chances of accidentally revealing my real IP address when doing things online. I also use Tor Browser for privacy-focused browsing, VirusTotal to scan suspicious files and URLs, and Have I Been Pwned to have a watch on potential data breaches. Through these security practices I show my awareness of network privacy, safe communication, threat awareness and the importance of minimizing exposure to online threats.
+</td>
+    <td>&bull; AdGuard, ProtonVPN, Tor, VirusTotal, Have I Been Pwned, WebRTC block</td>
   </tr>
   <tr>
     <td>☁️ Cloud &amp; Storage</td>
-    <td>&bull; I use these tools to store my projects' and capstones' data and keep backups, so I can recover if a system is hit by a DDoS attack or the server or cloud goes down.</td>
-    <td>&bull; Cloudflare, Firebase, DigitalOcean, Google Drive, Proxmox, Tailscale</td>
+    <td>&bull; I work with a combination of cloud platforms, virtualization technologies, networking solutions and development environments to constantly improve my technical knowledge through hands-on experimentation and homelabbing. These tools enable me to simulate real world IT infrastructures, deploy and manage virtual machines, experiment with network configurations, configure remote connectivity, and explore different server administration environments. And also
+i use cloud-based storage and infrastructure in order to manage my academic and development projects and capstone data. Moreover, I research topics related to protecting the data, making it available, and ensuring redundancy and disaster recovery for cases when there may be server crashes, disruptions to cloud-based services, DDoS attacks, and other infrastructure events.</td>
+    <td>&bull; Cloudflare, Firebase, DigitalOcean, Google Drive, Proxmox, Tailscale, Oracle Virtual Box, Browserling, Tryhackme homelabs</td>
   </tr>
 </table>
 
@@ -194,4 +196,4 @@
 
 ## 🐧 Motto
 
-<p>For every lock, there is someone out there trying to pick it or break in.</p>
+<p><i>For every lock, there is someone out there trying to pick it or break in.</i></p>
