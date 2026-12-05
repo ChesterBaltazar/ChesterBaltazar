@@ -139,7 +139,10 @@
   </tr>
   <tr>
     <td><a href="#">WinMap</a></td>
-    <td>Visualizes gathered SSID, BSSID, and other data as geolocation on a map, using Leaflet and data from <a href="https://wigle.net">WiGLE.net</a>. (Ongoing)</td>
+    <td>Visualizes gathered SSID, BSSID, and other data as geolocation on a map, using Leaflet and data from <a href="https://wigle.net">WiGLE.net</a>. (Ongoing)  </td>
+  </tr>
+      <td><a href="#"></td>
+      <td>Description coming soon!!!</td>
   </tr>
 </table>
 
@@ -151,33 +154,46 @@
     <th>What it does</th>
 </tr>
 <tr>
-    <th><a href="#">Home Network Setup</a></th>
-    <th><i>Description coming soon!!!</i></th>
+    <td><a href="#">Home Network Setup</a></td>
+    <td><i>Description coming soon!!!</i></td>
 </tr>
 <tr>
-    <th><a href="#">DHCP and Internet Access</th>
-    <th><i>Description coming soon!!!</i></th>
+    <td><a href="#">DHCP and Internet Access</td>
+    <td><i>Description coming soon!!!</i></td>
 </tr>
 <tr>
-    <th><a href="#"></th>
-    <th></th>
+    <td><a href="#">Open Shortest Path First (OSPF)</td>
+    <td><i>Description coming soon!!!</i></td>
     </tr>
 <tr>
-    <th></th>
-    <th></th>
+    <th><a href="#">Enhanced Interior Gateway Routing Protocol (EIGRP)</th>
+    <th><i>Description coming soon!!!</i></th>
 </tr>
-    <th></th>
-    <th></th>
 </table>
 
-## 🧪 Homelab Stacks
+## 👨‍💻 Contributions
+<table>
+<tr>
+  <th>Project Name</th>
+  <th>What it does</th>
+  <th>Date</th>
+</tr>
+<tr>
+  <td><a href="#">Crane and Trucking Company (NO CLIENT YET)</a></td>
+  <td><i>Description coming soon!!!</i></td>
+  <td>To be announced</td>
+</tr>
+</table>
 
+<i>this contributions is not just about building skills but instead it is for creating something useful that others can benefit from.</i>
+
+## 🧪 Homelab Stacks
 <p>Building, breaking, and learning in a production-grade home lab.</p>
 
 <table>
   <tr>
     <th>Area</th>
-    <th>What I do</th>
+    <th>What I does</th>
     <th>Tools</th>
   </tr>
   <tr>
