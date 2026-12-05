@@ -71,10 +71,12 @@
       <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
       <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
       <img src="https://img.shields.io/badge/.Net-purple?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET">
+      <img src="https://img.shields.io/badge/xampp-FB7A24?style=for-the-badge&logo=XAMPP&logoColor=white" alt="XAMPP">
       <img src="https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB" alt="Express.js">
       <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap">
       <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB">
       <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+      <img src="https://img.shields.io/badge/GitForWindows-80B3FF?style=for-the-badge&logo=gitforwindows&logoColor=white" alt="Git for Windows">
       <img src="https://img.shields.io/badge/Tmux-1BB91F?style=for-the-badge&logo=tmux&logoColor=white" alt="tmux">
       <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
       <img src="https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux">
@@ -87,6 +89,10 @@
       <img src="https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white" alt="VirtualBox">
       <img src="https://img.shields.io/badge/DigitalOcean-0080FF?style=for-the-badge&logo=digitalocean&logoColor=white" alt="DigitalOcean">
       <img src="https://img.shields.io/badge/Linux-%23FCC624.svg?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
+      <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu">
+      <img src="https://img.shields.io/badge/Linux%20Containers-333333?style=for-the-badge&logo=linuxcontainers&logoColor=white" alt="Linux Containers">
+      <img src="https://img.shields.io/badge/GNU%20BASH-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="GNU Bash">
+      <img src="https://img.shields.io/badge/linuxmint-86BE43?style=for-the-badge&logo=Linux%20Mint&logoColor=white" alt="Linux Mint">
       <img src="https://img.shields.io/badge/GIMP-FFFFFF?style=for-the-badge&logo=gimp&logoColor=%238C8073" alt="GIMP">
      <img src="https://img.shields.io/badge/Debian-black?style=for-the-badge&logo=debian&logoColor=A81D33" alt="Debian 13 trixie">
       <img src="https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white" alt="Markdown">
