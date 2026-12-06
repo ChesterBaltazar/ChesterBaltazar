@@ -87,8 +87,7 @@
       <img src="https://img.shields.io/badge/Metasploit-0067C5?style=for-the-badge&logo=metasploit&logoColor=white" alt="Metasploitable">
       <img src="https://img.shields.io/badge/Burpsuite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite">
       <img src="https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white" alt="VirtualBox">
-      <img 
-src="lds.io/badge/pfSense-black?style=for-the-badge&logo=pfsense&logoColor=%23212121" alt="pfSense">
+      <img src="https://img.shields.io/badge/pfSense-black?style=for-the-badge&logo=pfsense&logoColor=white" alt="pfSense">
       <img src="https://img.shields.io/badge/DigitalOcean-0080FF?style=for-the-badge&logo=digitalocean&logoColor=white" alt="DigitalOcean">
       <img src="https://img.shields.io/badge/Linux-%23FCC624.svg?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
       <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu">
