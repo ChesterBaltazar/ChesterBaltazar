@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Chester Baltazar a.k.a. ChEsTeR005</h1>
+<!-- <h1 align="center">Hi, I'm Chester Baltazar a.k.a. ChEsTeR005</h1>
 <p align="center"><i>IT Student &bull; Security Enthusiast &bull; Python &bull; Open-Source Builder</i></p>
 
 <p align="center">
@@ -198,21 +198,26 @@
     <th>Tools</th>
   </tr>
   <tr>
-    <td>⚙️ Virtual Machines</td>
+    <td><b>⚙️Virtual Machines</b></td>
     <td>&bull; Experienced with Metasploitable, Kali Linux, and Parrot Security OS. Currently learning pfSense for computer and network security.</td>
     <td>&bull; Kali Linux, ParrotOS, Metasploitable, Windows Server 2019, Xfce, GNOME</td>
   </tr>
   <tr>
-    <td>🛡️ Network &amp; Security</td>
-    <td>&bull; I use AdGuard on my phone to block intrusive ads, trackers, and potentially dangerous content on the internet. I have Proton VPN on my laptop to encrypt internet traffic, hide my public IP address, and improve my online privacy. I also configured my browser to block WebRTC IP address leaks, to reduce the chances of accidentally revealing my real IP address when doing things online. I also use Tor Browser for privacy-focused browsing, VirusTotal to scan suspicious files and URLs, and Have I Been Pwned to have a watch on potential data breaches. Through these security practices I show my awareness of network privacy, safe communication, threat awareness and the importance of minimizing exposure to online threats.
+    <td><b>🛡️Network &amp; Security</b></td>
+    <td>&bull; I use AdGuard on my phone to block intrusive ads, trackers, and potentially dangerous content on the internet. I have Proton VPN on my laptop and AdGuard VPN to encrypt internet traffic, hide my public IP address, and improve my online privacy. I also configured my browser to block WebRTC IP address leaks, to reduce the chances of accidentally revealing my real IP address when doing things online. I also use Tor Browser for privacy-focused browsing, VirusTotal to scan suspicious files and URLs, and Have I Been Pwned to have a watch on potential data breaches. Through these security practices I show my awareness of network privacy, safe communication, threat awareness and the importance of minimizing exposure to online threats.
 </td>
     <td>&bull; AdGuard, ProtonVPN, Tor, VirusTotal, Have I Been Pwned, WebRTC block</td>
   </tr>
   <tr>
-    <td>☁️ Cloud &amp; Storage</td>
+    <td>☁️<b>Cloud &amp; Storage</b></td>
     <td>&bull; I work with a combination of cloud platforms, virtualization technologies, networking solutions and development environments to constantly improve my technical knowledge through hands-on experimentation and homelabbing. These tools enable me to simulate real world IT infrastructures, deploy and manage virtual machines, experiment with network configurations, configure remote connectivity, and explore different server administration environments. And also
 i use cloud-based storage and infrastructure in order to manage my academic and development projects and capstone data. Moreover, I research topics related to protecting the data, making it available, and ensuring redundancy and disaster recovery for cases when there may be server crashes, disruptions to cloud-based services, DDoS attacks, and other infrastructure events.</td>
-    <td>&bull; Cloudflare, Firebase, DigitalOcean, Google Drive, Proxmox, Tailscale, Oracle Virtual Box, Browserling, Tryhackme homelabs</td>
+    <td>&bull; Cloudflare, Firebase, DigitalOcean, Google Drive, Tailscale, Browserling</td>
+  </tr>
+  <tr>
+    <td><b>👨‍🔬Homelab & Practice Labs</b></td>
+    <td></td>
+    <td>&bull; Oracle Virtual Machine, pfSense, Kali Linux, Debian, Metasploitable, Cisco Packet Tracer, Tryhackme, HTB, Portswigger, Switchlab</td>
   </tr>
 </table>
 
@@ -228,4 +233,4 @@ i use cloud-based storage and infrastructure in order to manage my academic and 
 
 ## 🐧 Motto
 
-<p><i>For every lock, there is someone out there trying to pick it or break in.</i></p>
+<p><i>For every lock, there is someone out there trying to pick it or break in.</i></p> -->
