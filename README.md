@@ -140,18 +140,25 @@
   <tr>
     <th>Project</th>
     <th>What it does</th>
+    <th>Description</th>
   </tr>
   <tr>
     <td><a href="#">WinMap</a></td>
-    <td>Visualizes gathered SSID, BSSID, and other data as geolocation on a map, using Leaflet and data from <a href="https://wigle.net">WiGLE.net</a>. (Ongoing)  </td>
+    <td>
+      Visualizes gathered SSID, BSSID, and other wireless network data
+      as geolocation points on a map using Leaflet and data from
+      <a href="https://wigle.net" target="_blank">WiGLE.net</a>.
+    </td>
+    <td>Ongoing development.</td>
   </tr>
-      <td><a href="#"></td>
-      <td>Description coming soon!!!</td>
+  <tr>
+    <td><a href="#">Project Name</a></td>
+    <td>Description coming soon!</td>
+    <td>Under development.</td>
   </tr>
 </table>
 
 ### Networking & Connectivity
-
 <table>
 <tr>
     <th>Project</th>
@@ -217,10 +224,30 @@
 i use cloud-based storage and infrastructure in order to manage my academic and development projects and capstone data. Moreover, I research topics related to protecting the data, making it available, and ensuring redundancy and disaster recovery for cases when there may be server crashes, disruptions to cloud-based services, DDoS attacks, and other infrastructure events.</td>
     <td>&bull; Cloudflare, Firebase, DigitalOcean, Google Drive, Tailscale, Browserling</td>
   </tr>
+</table>
+
+<table>
   <tr>
-    <td><b>👨‍🔬Homelab & Practice Labs</b></td>
-    <td></td>
-    <td>&bull; Oracle Virtual Machine, pfSense, Kali Linux, Debian, Metasploitable, Cisco Packet Tracer, Tryhackme, HTB, Portswigger, Switchlab</td>
+    <th>
+      Homelab Practice examples  
+    </th>
+    <th>
+      Skills Learned
+    </th>
+    <th>
+      Link
+    </th>
+  </tr>
+  <tr>
+    <th>TryHackme Advent of Cyber 2026</th>
+    <th>User Accounts(Windows), Password Security, Spotting Phising Emails, Linux Fundamentals &amp; Basics, OSINT, LLM Fundamentals, Web Fundamentals, </th>
+    <th>
+      <a href="https://tryhackme.com/adventofcyber26/recap/shared?ref=9de736fa5978"
+           target="_blank"
+           rel="noopener noreferrer">
+            Advent of Cyber 2026
+        </a>
+    </th>
   </tr>
 </table>
 
