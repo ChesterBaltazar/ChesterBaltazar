@@ -1,3 +1,6 @@
+<h1 align="center">Hello Everyone my name is Chester a.k.a ChEsTeR005</h1>
+<p align="center"><i>Nice to meet you all</i></p>
+
 <!-- <h1 align="center">Hi, I'm Chester Baltazar a.k.a. ChEsTeR005</h1>
 <p align="center"><i>IT Student &bull; Security Enthusiast &bull; Python &bull; Open-Source Builder</i></p>
 
@@ -220,6 +223,8 @@ i use cloud-based storage and infrastructure in order to manage my academic and 
     <td>&bull; Oracle Virtual Machine, pfSense, Kali Linux, Debian, Metasploitable, Cisco Packet Tracer, Tryhackme, HTB, Portswigger, Switchlab</td>
   </tr>
 </table>
+
+<img width="807" height="446" alt="image" src="https://github.com/user-attachments/assets/afb1ae84-ea0e-4296-bbb0-32543790336f" alt="Virtual Homelab Stacks"/>
 
 <p><i>This lab isn't just a playground. It's where I test security tools, break things, defend, practice incident response, and develop the automation I share with my community.</i></p>
 
