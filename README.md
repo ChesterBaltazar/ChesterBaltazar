@@ -151,11 +151,6 @@
     </td>
     <td>Ongoing development.</td>
   </tr>
-  <tr>
-    <td><a href="#">Project Name</a></td>
-    <td>Description coming soon!</td>
-    <td>Under development.</td>
-  </tr>
 </table>
 
 ### Networking & Connectivity
@@ -226,21 +221,17 @@ i use cloud-based storage and infrastructure in order to manage my academic and 
   </tr>
 </table>
 
+<img width="1908" height="800" alt="TryHackme Advent of Cyber" src="https://github.com/user-attachments/assets/b8443a37-7d56-4dc7-a7d8-2f09c243c5a8" />
+
 <table>
   <tr>
-    <th>
-      Homelab Practice examples  
-    </th>
-    <th>
-      Skills Learned
-    </th>
-    <th>
-      Link
-    </th>
+    <th>Homelab Practice examples</th>
+    <th>What skills did i learned</th>
+    <th>Link</th>
   </tr>
   <tr>
     <th>TryHackme Advent of Cyber 2026</th>
-    <th>User Accounts(Windows), Password Security, Spotting Phising Emails, Linux Fundamentals &amp; Basics, OSINT, LLM Fundamentals, Web Fundamentals, </th>
+    <th>User Accounts(Windows), Password Security, Spotting Phising Emails, Linux Fundamentals &amp; Basics, OSINT, LLM Fundamentals, Web Fundamentals, Directory Brute-forcing</th>
     <th>
       <a href="https://tryhackme.com/adventofcyber26/recap/shared?ref=9de736fa5978"
            target="_blank"
@@ -251,7 +242,7 @@ i use cloud-based storage and infrastructure in order to manage my academic and 
   </tr>
 </table>
 
-<img width="807" height="446" alt="image" src="https://github.com/user-attachments/assets/afb1ae84-ea0e-4296-bbb0-32543790336f" alt="Virtual Homelab Stacks"/>
+<img width="807" height="446" alt="image" alt="Virtual Machine Operating Systems" src="https://github.com/user-attachments/assets/afb1ae84-ea0e-4296-bbb0-32543790336f" alt="Virtual Homelab Stacks"/>
 
 <p><i>This lab isn't just a playground. It's where I test security tools, break things, defend, practice incident response, and develop the automation I share with my community.</i></p>
 
