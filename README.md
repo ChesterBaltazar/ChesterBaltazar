@@ -1,7 +1,7 @@
 <h1 align="center">Hello Everyone my name is Chester a.k.a ChEsTeR005</h1>
 <p align="center"><i>Nice to meet you all</i></p>
 
-<!-- <h1 align="center">Hi, I'm Chester Baltazar a.k.a. ChEsTeR005</h1>
+<!--<h1 align="center">Hi, I'm Chester Baltazar a.k.a. ChEsTeR005</h1>
 <p align="center"><i>IT Student &bull; Security Enthusiast &bull; Python &bull; Open-Source Builder</i></p>
 
 <p align="center">
@@ -83,10 +83,11 @@
       <img src="https://img.shields.io/badge/Tmux-1BB91F?style=for-the-badge&logo=tmux&logoColor=white" alt="tmux">
       <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
       <img src="https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux">
+      <img src="https://img.shields.io/badge/Parrot%20Security-white?style=for-the-badge&logo=parrotsecurity&logoColor=15E0ED" alt="Parrot Security">
       <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase">
       <img src="https://img.shields.io/badge/-ReactJs-61DAFB?logo=react&logoColor=white&style=for-the-badge" alt="React JS">
       <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark">
-      <img src="https://img.shields.io/badge/hashcat-black?style=for-the-badge&logo=hashcat&logoColor=white" alt="hashcat">
+      <img src="https://img.shields.io/badge/Claude-white?style=for-the-badge&logo=claude&logoColor=D97757" alt="claude">
       <img src="https://img.shields.io/badge/Metasploit-0067C5?style=for-the-badge&logo=metasploit&logoColor=white" alt="Metasploitable">
       <img src="https://img.shields.io/badge/Burpsuite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite">
       <img src="https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white" alt="VirtualBox">
@@ -119,6 +120,7 @@
       <img src="https://img.shields.io/badge/Postman-orange?style=for-the-badge&logo=postman&logoColor=white" alt="Postman">
       <img src="https://img.shields.io/badge/Linksys-black?style=for-the-badge&logo=linksys&logoColor=white" alt="Linksys">
       <img src="https://img.shields.io/badge/Proton%20VPN-gray?style=for-the-badge&logo=protonvpn&logoColor=%2366DEB1" alt="Proton VPN">
+      <img src="https://img.shields.io/badge/AdGuard-white?style=for-the-badge&logo=adguard&logoColor=68BC71" alt="AdGuard">
       <img src="https://img.shields.io/badge/Socket.io-white?style=for-the-badge&logo=socketdotio&logoColor=black" alt="Socket.io">
       <img src="https://img.shields.io/badge/ifixit-blue?style=for-the-badge&logo=ifixit&logoColor=white" alt="iFixit">
       <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare">
