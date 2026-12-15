@@ -230,6 +230,7 @@ i use cloud-based storage and infrastructure in order to manage my academic and 
     <th>Homelab Practice examples</th>
     <th>What skills did i learned</th>
     <th>Link</th>
+    <th>Proof</th>
   </tr>
   <tr>
     <th>TryHackme Advent of Cyber 2026</th>
@@ -240,6 +241,9 @@ i use cloud-based storage and infrastructure in order to manage my academic and 
            rel="noopener noreferrer">
             Advent of Cyber 2026
         </a>
+    </th>
+    <th>
+        <img width="1122" height="686" alt="image" src="https://github.com/user-attachments/assets/2b7dc104-d31f-41b1-85d5-f969fc56f5aa" />
     </th>
   </tr>
 </table>
