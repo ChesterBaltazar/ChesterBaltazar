@@ -234,7 +234,7 @@ i use cloud-based storage and infrastructure in order to manage my academic and 
   </tr>
   <tr>
     <th>TryHackme Advent of Cyber 2026</th>
-    <th>User Accounts (Windows), Password Security, Spotting Phising Emails, Linux Fundamentals &amp; Basics, OSINT, AI | LLM Fundamentals, Web Fundamentals, Web | Directory Brute-forcing, Web | IDOR, Web | SQL injection, AI | prompt Injection, SOC fundamentals, Malware Awareness, Network Traffic Analysis, Log Analysis, Digitail Forensics, Offensive Fundamentals, Enumeration | Nmap, Privilege Escalation, AI | Indirect Prompt Injection, CLOUD | AWS</th>
+    <th>User Accounts (Windows), Password Security, Spotting Phising Emails, Linux Fundamentals &amp; Basics, OSINT, AI | LLM Fundamentals, Web Fundamentals, Web | Directory Brute-forcing, Web | IDOR, Web | SQL injection, AI | prompt Injection, SOC fundamentals, Malware Awareness, Network Traffic Analysis, Log Analysis, Digitail Forensics, Offensive Fundamentals, Enumeration | Nmap, Privilege Escalation, AI | Indirect Prompt Injection, CLOUD | AWS, Network Traffic Analysis | Wireshark (Packet Capture, Protocol, Ip address Source and Destination)</th>
     <th>
       <a href="https://tryhackme.com/adventofcyber26/recap/shared?ref=9de736fa5978"
            target="_blank"
