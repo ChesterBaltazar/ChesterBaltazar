@@ -1,7 +1,7 @@
 <h1 align="center">Hello Everyone my name is Chester a.k.a ChEsTeR005</h1>
 <p align="center"><i>Nice to meet you all</i></p>
 
-<!--<h1 align="center">Hi, I'm Chester Baltazar a.k.a. ChEsTeR005</h1>
+<!-- <h1 align="center">Hi, I'm Chester Baltazar a.k.a. ChEsTeR005</h1>
 <p align="center"><i>IT Student &bull; Security Enthusiast &bull; Python &bull; Open-Source Builder</i></p>
 
 <p align="center">
@@ -29,6 +29,11 @@
 </p>
 
 <p align="center"><i><b>I Build things, Break things, and Fix things</b></i></p>
+
+<p align="center">
+  <img width="450" height="255" alt="image" src="https://github.com/user-attachments/assets/f0f5f462-ac34-45b5-afe2-fe3f3da4e141" />
+  <img width="450" height="255" alt="image" src="https://github.com/user-attachments/assets/f3a47341-5bce-4785-bfbd-ab3daadbfd48" />
+</p>
 
 ## ⏰ At a Glance
 
