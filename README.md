@@ -249,7 +249,9 @@ i use cloud-based storage and infrastructure in order to manage my academic and 
     </th>
     <th>
         <img width="1122" height="686" alt="image" src="https://github.com/user-attachments/assets/2b7dc104-d31f-41b1-85d5-f969fc56f5aa" />
+        <img width="1026" height="778" alt="image" src="https://github.com/user-attachments/assets/b1517b7c-18d6-4846-8bd9-b961f7e77792" />
     </th>
+    
   </tr>
 </table>
 
