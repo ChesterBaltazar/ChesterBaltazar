@@ -93,8 +93,10 @@
       <img src="https://img.shields.io/badge/-ReactJs-61DAFB?logo=react&logoColor=white&style=for-the-badge" alt="React JS">
       <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark">
       <img src="https://img.shields.io/badge/Claude-white?style=for-the-badge&logo=claude&logoColor=D97757" alt="claude">
+      <img src="https://img.shields.io/badge/GEMINI%20-%20black?style=for-the-badge&logo=googlegemini&logoColor=8E75B2" alt="GEMINI">
       <img src="https://img.shields.io/badge/Metasploit-0067C5?style=for-the-badge&logo=metasploit&logoColor=white" alt="Metasploitable">
       <img src="https://img.shields.io/badge/Burpsuite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite">
+      <img src="https://img.shields.io/badge/owasp%20zap%20-%20gray?style=for-the-badge&logo=owasp&logoColor=000000" alt="OWASP ZAP">
       <img src="https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white" alt="VirtualBox">
       <img src="https://img.shields.io/badge/pfSense-black?style=for-the-badge&logo=pfsense&logoColor=white" alt="pfSense">
       <img src="https://img.shields.io/badge/DigitalOcean-0080FF?style=for-the-badge&logo=digitalocean&logoColor=white" alt="DigitalOcean">
